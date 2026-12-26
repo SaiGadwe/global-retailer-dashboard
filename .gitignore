@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Raw & cleaned data (uncomment the lines below if you prefer not to commit full CSVs)
+# data/raw/*.csv
+# data/clean/*.csv
+
+# SQL Server / temp files
+*.bak
+*.ldf
+*.mdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Power BI temp / cache files
+*.tmp
+~$*
